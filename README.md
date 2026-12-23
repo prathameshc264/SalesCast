@@ -8,19 +8,7 @@ Built with **JavaScript · Plotly.js · Tesseract OCR · CSS Design System** (Ve
 
 ## ⚡ Live Vercel Deployment (1-Click)
 
-This repository is pre-configured with [vercel.json](file:///d:/SalesCast_2/vercel.json) and [.vercelignore](file:///d:/SalesCast_2/.vercelignore) for native, high-speed static deployment on Vercel:
-
-1. Push your repository to GitHub:
-   ```bash
-   git add .
-   git commit -m "Configure SalesCast Pro for Vercel deployment"
-   git push origin main
-   ```
-2. Go to **[vercel.com/new](https://vercel.com/new)**.
-3. Import your GitHub repository (`salescast-pro`).
-4. Click **Deploy**!
-   - Build completes in ~1 second with zero dependency bottlenecks.
-   - Live URL: `https://your-project.vercel.app`
+https://salescast-chi.vercel.app/
 
 ---
 
@@ -88,5 +76,3 @@ salescast-pro/
 
 ---
 
-## 📄 License
-MIT
